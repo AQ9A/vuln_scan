@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VulnScope UI Coverage Report</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 20px; background: #1a1a1a; color: #e0e0e0; }
+    .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 2rem; border-radius: 12px; margin-bottom: 2rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .stat-card { background: #2a2a2a; padding: 1.5rem; border-radius: 8px; border: 1px solid #3a3a3a; }
+    .stat-value { font-size: 2rem; font-weight: bold; }
+    .stat-label { color: #888; font-size: 0.9rem; }
+    .pass { color: #10b981; }
+    .fail { color: #ef4444; }
+    .skip { color: #f59e0b; }
+    table { width: 100%; border-collapse: collapse; background: #2a2a2a; border-radius: 8px; overflow: hidden; }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid #3a3a3a; }
+    th { background: #1a1a1a; font-weight: 600; }
+    .error { background: #7f1d1d; padding: 1rem; border-radius: 8px; margin: 1rem 0; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>VulnScope UI Coverage Report</h1>
+    <p>Generated: 1/9/2026, 1:41:02 AM</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">Routes Discovered</div>
+      <div class="stat-value">3</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Routes Tested</div>
+      <div class="stat-value pass">3</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Routes Failed</div>
+      <div class="stat-value fail">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Elements Discovered</div>
+      <div class="stat-value">18</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Elements Tested</div>
+      <div class="stat-value pass">8</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Skipped (Risky)</div>
+      <div class="stat-value skip">0</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Elements Failed</div>
+      <div class="stat-value fail">3</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Coverage</div>
+      <div class="stat-value pass">100%</div>
+    </div>
+  </div>
+
+  <h2>Routes</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Path</th>
+        <th>URL</th>
+        <th>Status</th>
+        <th>Errors</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>http://localhost:3000/dashboard</td>
+          <td class="pass">
+            Passed
+          </td>
+          <td>0</td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>http://localhost:3000/workspaces</td>
+          <td class="pass">
+            Passed
+          </td>
+          <td>0</td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>http://localhost:3000/metrics</td>
+          <td class="pass">
+            Passed
+          </td>
+          <td>0</td>
+        </tr>
+      
+    </tbody>
+  </table>
+
+  <h2>Errors</h2>
+  
+    <div class="error">
+      <strong>/workspaces</strong> - [data-testid="create-workspace-button"]<br>
+      Not actionable at interaction time (detached/disabled/covered)
+      
+    </div>
+  
+    <div class="error">
+      <strong>/workspaces</strong> - [data-testid="workspace-card-2"]<br>
+      Not actionable at interaction time (detached/disabled/covered)
+      
+    </div>
+  
+    <div class="error">
+      <strong>/dashboard</strong> - [data-testid="scan-link-1"]<br>
+      Not actionable at interaction time (detached/disabled/covered)
+      
+    </div>
+  
+
+  <h2>All Elements</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Route</th>
+        <th>Selector</th>
+        <th>Type</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="nav-dashboard-link"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="nav-workspaces-link"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="nav-dashboard-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="nav-workspaces-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="nav-metrics-link"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>[data-testid="nav-dashboard-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>[data-testid="nav-workspaces-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>[data-testid="nav-metrics-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>[data-testid="nav-new-scan-link"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/metrics</td>
+          <td>[data-testid="nav-logout-button"]</td>
+          <td>button</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="nav-new-scan-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="nav-logout-button"]</td>
+          <td>button</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="create-workspace-button"]</td>
+          <td>button</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/workspaces</td>
+          <td>[data-testid="workspace-card-2"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="nav-metrics-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="nav-new-scan-link"]</td>
+          <td>a</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="nav-logout-button"]</td>
+          <td>button</td>
+          <td class="skip">
+            skipped_duplicate
+          </td>
+        </tr>
+      
+        <tr>
+          <td>/dashboard</td>
+          <td>[data-testid="scan-link-1"]</td>
+          <td>a</td>
+          <td class="pass">
+            tested
+          </td>
+        </tr>
+      
+    </tbody>
+  </table>
+</body>
+</html>
+    
